@@ -1,0 +1,20 @@
+﻿@page "/"
+@inject NavigationManager Nav
+
+@code {
+    protected override void OnInitialized()
+    {
+        // Redirect to /fetchdata immediately when the app loads
+        Nav.NavigateTo("/fetchdata", true);
+    }
+}
+
+@* @page "/" *@
+
+@* <PageTitle>Index</PageTitle> *@
+
+@* <h1>Hello, world!</h1> *@
+
+@* Welcome to your new app. *@
+
+@* <SurveyPrompt Title="How is Blazor working for you?" /> *@
